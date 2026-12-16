@@ -1,0 +1,67 @@
+﻿# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+credentials.json
+secrets.json
+
+# Source data and generated artifacts
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+*.tsv
+*.parquet
+*.zip
+
+# SQL Server database and backup files
+*.mdf
+*.ndf
+*.ldf
+*.bak
+*.trn
+*.bacpac
+*.dacpac
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+*.swp
+*.old
+*.orig
+*~
+~$*
+
+# Local IDE configuration
+.vscode/
+.idea/
+.vs/
+*.user
+*.suo
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local generated output
+output/
+outputs/
+artifacts/
+exports/
+logs/
