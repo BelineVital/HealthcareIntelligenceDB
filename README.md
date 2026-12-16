@@ -58,14 +58,14 @@ distinct database schemas.
 
 ```mermaid
 flowchart TD
-    A[HRSA UDS Source Workbook] --> B[Python Profiling and Ingestion]
-    B --> C[raw - Source-Aligned Storage]
-    B --> D[audit - Ingestion Controls]
-    C --> E[stg - Validation and Transformation]
+    A[HRSA UDS] --> B[Python]
+    B --> C[raw]
+    B --> D[audit]
+    C --> E[stg]
     D -. Lineage and Controls .-> E
-    E --> F[dw - Dimensional Warehouse]
-    F --> G[rpt - Analytical Reporting]
-    G --> H[Business Intelligence and Decision Support]
+    E --> F[dw]
+    F --> G[rpt]
+    G --> H[Analytics]
 ```
 
 | Schema | Responsibility |
